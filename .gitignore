@@ -1,0 +1,13 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+*.tfvars
+
+# Credenciales de GCP
+*.json
+
+# OS files
+.DS_Store
+Thumbs.db
