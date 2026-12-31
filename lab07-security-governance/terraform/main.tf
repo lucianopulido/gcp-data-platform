@@ -29,7 +29,7 @@ resource "google_bigquery_dataset" "dataset" {
   friendly_name               = "Lab 07 Dataset"
   description                 = "Dataset para pruebas de Seguridad y Gobernanza"
   location                    = "US"
-  default_table_expiration_ms = 3600000 # 1 hora
+  default_table_expiration_ms = 36000000 # 1 hora
   delete_contents_on_destroy  = true
 }
 
