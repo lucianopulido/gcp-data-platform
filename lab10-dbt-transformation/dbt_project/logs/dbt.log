@@ -1,0 +1,461 @@
+[0m15:07:48.850920 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000285F4EC2900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000285F2A04910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000285F796F890>]}
+
+
+============================== 15:07:48.859555 | 68e8c9cc-9cc8-4072-8bae-4cd50b4aa57c ==============================
+[0m15:07:48.859555 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m15:07:48.861215 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Luciano Pulido\\Programacion\\Data Engineering\\curso-gcp-bigquery\\lab10-dbt-transformation\\dbt_project', 'invocation_command': 'dbt run', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Luciano Pulido\\Programacion\\Data Engineering\\curso-gcp-bigquery\\lab10-dbt-transformation\\dbt_project\\logs'}
+[0m15:07:48.862621 [debug] [MainThread]: Tracking: tracking
+[0m15:07:51.622185 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '68e8c9cc-9cc8-4072-8bae-4cd50b4aa57c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000285FBEDA060>]}
+[0m15:07:51.744691 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '68e8c9cc-9cc8-4072-8bae-4cd50b4aa57c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000285F5B30F30>]}
+[0m15:07:51.745974 [info ] [MainThread]: Registered adapter: bigquery=1.12.5
+[0m15:07:53.165399 [debug] [MainThread]: checksum: a278de2b3e043a8a762dea9836fe938d3633d7d7d505f9714458dc822340673c, vars: {}, profile: dbt_project_profile, target: dev, version: 1.13.0b1
+[0m15:07:53.167488 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m15:07:53.168772 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '68e8c9cc-9cc8-4072-8bae-4cd50b4aa57c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000285FD291F50>]}
+[0m15:07:54.776565 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 2 unused configuration paths:
+- models.dbt_project_profile.marts
+- models.dbt_project_profile.staging
+[0m15:07:54.781579 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '68e8c9cc-9cc8-4072-8bae-4cd50b4aa57c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000285F75EDE50>]}
+[0m15:07:54.889442 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\manifest.json
+[0m15:07:54.933432 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\semantic_manifest.json
+[0m15:07:54.988765 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\osi_document.json
+[0m15:07:55.015936 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '68e8c9cc-9cc8-4072-8bae-4cd50b4aa57c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000285FD545C50>]}
+[0m15:07:55.016574 [info ] [MainThread]: Found 564 macros
+[0m15:07:55.017262 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '68e8c9cc-9cc8-4072-8bae-4cd50b4aa57c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000285FD417930>]}
+[0m15:07:55.020856 [warn ] [MainThread]: [[33mWARNING[0m]: Nothing to do. Try checking your model configs and model specification args
+[0m15:07:55.022615 [debug] [MainThread]: Command end result
+[0m15:07:55.093549 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\manifest.json
+[0m15:07:55.099707 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\semantic_manifest.json
+[0m15:07:55.105732 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\osi_document.json
+[0m15:07:55.113360 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\run_results.json
+[0m15:07:55.115953 [debug] [MainThread]: Command `dbt run` succeeded at 15:07:55.115694 after 6.55 seconds
+[0m15:07:55.116820 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000285FD55C650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000285F7946DB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000285F7946200>]}
+[0m15:07:55.117585 [debug] [MainThread]: Flushing usage events
+[0m15:07:56.167179 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:08:00.777668 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000268D0DB2900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000268CE8F4910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000268D385F890>]}
+
+
+============================== 15:08:00.784167 | 335a4d0f-81e0-43c0-b4a5-0a27e5e67493 ==============================
+[0m15:08:00.784167 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m15:08:00.785575 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Luciano Pulido\\Programacion\\Data Engineering\\curso-gcp-bigquery\\lab10-dbt-transformation\\dbt_project', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt test', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Luciano Pulido\\Programacion\\Data Engineering\\curso-gcp-bigquery\\lab10-dbt-transformation\\dbt_project\\logs'}
+[0m15:08:00.786442 [debug] [MainThread]: Tracking: tracking
+[0m15:08:01.871680 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '335a4d0f-81e0-43c0-b4a5-0a27e5e67493', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000268D8D9A060>]}
+[0m15:08:01.917600 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '335a4d0f-81e0-43c0-b4a5-0a27e5e67493', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000268D1A20F30>]}
+[0m15:08:01.918418 [info ] [MainThread]: Registered adapter: bigquery=1.12.5
+[0m15:08:02.222490 [debug] [MainThread]: checksum: a278de2b3e043a8a762dea9836fe938d3633d7d7d505f9714458dc822340673c, vars: {}, profile: dbt_project_profile, target: dev, version: 1.13.0b1
+[0m15:08:02.286371 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m15:08:02.286686 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m15:08:02.286862 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m15:08:02.287117 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 2 unused configuration paths:
+- models.dbt_project_profile.marts
+- models.dbt_project_profile.staging
+[0m15:08:02.290159 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '335a4d0f-81e0-43c0-b4a5-0a27e5e67493', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000268D93EA550>]}
+[0m15:08:02.334329 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\manifest.json
+[0m15:08:02.336516 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\semantic_manifest.json
+[0m15:08:02.352398 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\osi_document.json
+[0m15:08:02.369074 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '335a4d0f-81e0-43c0-b4a5-0a27e5e67493', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000268D95866C0>]}
+[0m15:08:02.369443 [info ] [MainThread]: Found 564 macros
+[0m15:08:02.369851 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '335a4d0f-81e0-43c0-b4a5-0a27e5e67493', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000268D9573930>]}
+[0m15:08:02.370843 [warn ] [MainThread]: [[33mWARNING[0m]: Nothing to do. Try checking your model configs and model specification args
+[0m15:08:02.372716 [debug] [MainThread]: Command end result
+[0m15:08:02.395077 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\manifest.json
+[0m15:08:02.397476 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\semantic_manifest.json
+[0m15:08:02.400169 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\osi_document.json
+[0m15:08:02.403485 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\run_results.json
+[0m15:08:02.404316 [debug] [MainThread]: Command `dbt test` succeeded at 15:08:02.404218 after 1.87 seconds
+[0m15:08:02.404609 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000268D3653A00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000268D955E690>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000268D955E8D0>]}
+[0m15:08:02.404869 [debug] [MainThread]: Flushing usage events
+[0m15:08:03.233182 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:05:46.805459 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029C2E7F1550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029C2C3442D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029C30B9B9D0>]}
+
+
+============================== 16:05:46.808672 | ca972b63-c54e-48b8-b56a-0c273955ab1e ==============================
+[0m16:05:46.808672 [info ] [MainThread]: Running with dbt=1.11.17
+[0m16:05:46.809317 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Luciano Pulido\\Programacion\\Data Engineering\\curso-gcp-bigquery\\lab10-dbt-transformation\\dbt_project', 'invocation_command': 'dbt run', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Luciano Pulido\\Programacion\\Data Engineering\\curso-gcp-bigquery\\lab10-dbt-transformation\\dbt_project\\logs'}
+[0m16:05:47.698648 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'ca972b63-c54e-48b8-b56a-0c273955ab1e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029C34DBDF30>]}
+[0m16:05:47.743902 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'ca972b63-c54e-48b8-b56a-0c273955ab1e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029C34CF2580>]}
+[0m16:05:47.744534 [info ] [MainThread]: Registered adapter: bigquery=1.12.5
+[0m16:05:48.140816 [debug] [MainThread]: checksum: 6b6411fb925d7fe017d7428f9d9af996704b52c1bbfb75b401b39f0bcbc3f5dc, vars: {}, profile: , target: , version: 1.11.17
+[0m16:05:48.283223 [debug] [MainThread]: Failed to load parsed file from disk at C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\partial_parse.msgpack: Field "flat_graph" of type Dict[str, Any] in Manifest has invalid value None
+[0m16:05:48.284343 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'ca972b63-c54e-48b8-b56a-0c273955ab1e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029C34D23E50>]}
+[0m16:05:49.508688 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'ca972b63-c54e-48b8-b56a-0c273955ab1e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029C34D9CF50>]}
+[0m16:05:49.592927 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\manifest.json
+[0m16:05:49.595983 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\semantic_manifest.json
+[0m16:05:49.651486 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'ca972b63-c54e-48b8-b56a-0c273955ab1e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029C351C2A50>]}
+[0m16:05:49.651892 [info ] [MainThread]: Found 2 models, 3 data tests, 1 source, 564 macros
+[0m16:05:49.652411 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'ca972b63-c54e-48b8-b56a-0c273955ab1e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029C35102270>]}
+[0m16:05:49.653917 [info ] [MainThread]: 
+[0m16:05:49.654387 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m16:05:49.654800 [info ] [MainThread]: 
+[0m16:05:49.655337 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m16:05:49.658362 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_curso-gcp-bigquery-518100'
+[0m16:05:49.658813 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:05:51.825355 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_curso-gcp-bigquery-518100, now create_curso-gcp-bigquery-518100_lab10_analytics)
+[0m16:05:51.826074 [debug] [ThreadPool]: Creating schema "database: "curso-gcp-bigquery-518100"
+schema: "lab10_analytics"
+"
+[0m16:05:51.831965 [debug] [ThreadPool]: On create_curso-gcp-bigquery-518100_lab10_analytics: /* {"app": "dbt", "dbt_version": "1.11.17", "profile_name": "dbt_project_profile", "target_name": "dev", "connection_name": "create_curso-gcp-bigquery-518100_lab10_analytics"} */
+create schema if not exists `curso-gcp-bigquery-518100`.`lab10_analytics`
+  
+[0m16:05:51.832269 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m16:05:52.534578 [debug] [ThreadPool]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=curso-gcp-bigquery-518100&j=bq:US:bf9608b8-5156-4f81-a7ea-acf5ab58de18&page=queryresults
+[0m16:05:53.532780 [debug] [ThreadPool]: SQL status: OK in 0.998 seconds
+[0m16:05:53.595718 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_curso-gcp-bigquery-518100_lab10_analytics'
+[0m16:05:53.596084 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:05:54.546975 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'ca972b63-c54e-48b8-b56a-0c273955ab1e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029C353213D0>]}
+[0m16:05:54.547553 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m16:05:54.600461 [debug] [Thread-1 (]: Began running node model.dbt_project_profile.stg_raw_orders
+[0m16:05:54.600892 [info ] [Thread-1 (]: 1 of 2 START sql view model lab10_analytics.stg_raw_orders ..................... [RUN]
+[0m16:05:54.601849 [debug] [Thread-1 (]: Acquiring new bigquery connection 'model.dbt_project_profile.stg_raw_orders'
+[0m16:05:54.602285 [debug] [Thread-1 (]: Began compiling node model.dbt_project_profile.stg_raw_orders
+[0m16:05:54.607146 [debug] [Thread-1 (]: Writing injected SQL for node "model.dbt_project_profile.stg_raw_orders"
+[0m16:05:54.608432 [debug] [Thread-1 (]: Began executing node model.dbt_project_profile.stg_raw_orders
+[0m16:05:54.628719 [debug] [Thread-1 (]: Writing runtime sql for node "model.dbt_project_profile.stg_raw_orders"
+[0m16:05:54.630557 [debug] [Thread-1 (]: On model.dbt_project_profile.stg_raw_orders: /* {"app": "dbt", "dbt_version": "1.11.17", "profile_name": "dbt_project_profile", "target_name": "dev", "node_id": "model.dbt_project_profile.stg_raw_orders"} */
+
+
+  create or replace view `curso-gcp-bigquery-518100`.`lab10_analytics`.`stg_raw_orders`
+  OPTIONS()
+  as WITH source AS (
+  SELECT * FROM `curso-gcp-bigquery-518100`.`lab10_raw`.`raw_orders`
+)
+
+SELECT
+  order_id,
+  customer_id,
+  -- dbt se encarga de convertir la fecha en cadena de texto a un formato tipo DATE real
+  PARSE_DATE('%Y-%m-%d', order_date) AS order_date,
+  amount,
+  COALESCE(status, 'unknown') AS status
+FROM source;
+
+
+[0m16:05:54.630956 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m16:05:55.315383 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=curso-gcp-bigquery-518100&j=bq:US:a0a4093c-1b39-4b07-88dc-e96d5aec79fe&page=queryresults
+[0m16:05:55.315834 [error] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=curso-gcp-bigquery-518100&j=bq:US:a0a4093c-1b39-4b07-88dc-e96d5aec79fe&page=queryresults
+[0m16:05:55.330431 [debug] [Thread-1 (]: Database Error in model stg_raw_orders (models\staging\stg_raw_orders.sql)
+  Not found: Table curso-gcp-bigquery-518100:lab10_raw.raw_orders was not found in location US
+  compiled code at target\run\dbt_project_profile\models\staging\stg_raw_orders.sql
+[0m16:05:55.331906 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ca972b63-c54e-48b8-b56a-0c273955ab1e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029C2EC6D9C0>]}
+[0m16:05:55.332411 [error] [Thread-1 (]: 1 of 2 ERROR creating sql view model lab10_analytics.stg_raw_orders ............ [[31mERROR[0m in 0.73s]
+[0m16:05:55.332867 [debug] [Thread-1 (]: Finished running node model.dbt_project_profile.stg_raw_orders
+[0m16:05:55.333250 [debug] [Thread-7 (]: Marking all children of 'model.dbt_project_profile.stg_raw_orders' to be skipped because of status 'error'.  Reason: Database Error in model stg_raw_orders (models\staging\stg_raw_orders.sql)
+  Not found: Table curso-gcp-bigquery-518100:lab10_raw.raw_orders was not found in location US
+  compiled code at target\run\dbt_project_profile\models\staging\stg_raw_orders.sql.
+[0m16:05:55.334181 [debug] [Thread-2 (]: Began running node model.dbt_project_profile.fct_orders_summary
+[0m16:05:55.334475 [info ] [Thread-2 (]: 2 of 2 SKIP relation lab10_analytics.fct_orders_summary ........................ [[33mSKIP[0m]
+[0m16:05:55.334796 [debug] [Thread-2 (]: Finished running node model.dbt_project_profile.fct_orders_summary
+[0m16:05:55.336029 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m16:05:55.336794 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m16:05:55.337007 [debug] [MainThread]: Connection 'create_curso-gcp-bigquery-518100_lab10_analytics' was properly closed.
+[0m16:05:55.337176 [debug] [MainThread]: Connection 'list_curso-gcp-bigquery-518100_lab10_analytics' was properly closed.
+[0m16:05:55.337340 [debug] [MainThread]: Connection 'model.dbt_project_profile.stg_raw_orders' was properly closed.
+[0m16:05:55.337523 [info ] [MainThread]: 
+[0m16:05:55.337802 [info ] [MainThread]: Finished running 1 table model, 1 view model in 0 hours 0 minutes and 5.68 seconds (5.68s).
+[0m16:05:55.338288 [debug] [MainThread]: Command end result
+[0m16:05:55.360811 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\manifest.json
+[0m16:05:55.362835 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\semantic_manifest.json
+[0m16:05:55.366957 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\run_results.json
+[0m16:05:55.367192 [info ] [MainThread]: 
+[0m16:05:55.367570 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m16:05:55.367818 [info ] [MainThread]: 
+[0m16:05:55.368092 [error] [MainThread]: [31mFailure in model stg_raw_orders (models\staging\stg_raw_orders.sql)[0m
+[0m16:05:55.368746 [error] [MainThread]:   Database Error in model stg_raw_orders (models\staging\stg_raw_orders.sql)
+  Not found: Table curso-gcp-bigquery-518100:lab10_raw.raw_orders was not found in location US
+  compiled code at target\run\dbt_project_profile\models\staging\stg_raw_orders.sql
+[0m16:05:55.369172 [info ] [MainThread]: 
+[0m16:05:55.369497 [info ] [MainThread]:   compiled code at target\compiled\dbt_project_profile\models\staging\stg_raw_orders.sql
+[0m16:05:55.369838 [info ] [MainThread]: 
+[0m16:05:55.370231 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=1 SKIP=1 NO-OP=0 TOTAL=2
+[0m16:05:55.371159 [debug] [MainThread]: Command `dbt run` failed at 16:05:55.371078 after 8.70 seconds
+[0m16:05:55.371437 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029C36A73930>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029C36B85010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029C35258F50>]}
+[0m16:05:55.371708 [debug] [MainThread]: Flushing usage events
+[0m16:05:56.135555 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:09:34.691802 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DC813CD550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DCFEF342D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DC837879D0>]}
+
+
+============================== 16:09:34.695122 | 2c765528-07d4-4e28-890d-3a95858895ba ==============================
+[0m16:09:34.695122 [info ] [MainThread]: Running with dbt=1.11.17
+[0m16:09:34.695708 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Luciano Pulido\\Programacion\\Data Engineering\\curso-gcp-bigquery\\lab10-dbt-transformation\\dbt_project', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'log_path': 'C:\\Luciano Pulido\\Programacion\\Data Engineering\\curso-gcp-bigquery\\lab10-dbt-transformation\\dbt_project\\logs'}
+[0m16:09:35.497483 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '2c765528-07d4-4e28-890d-3a95858895ba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DC87AEDF30>]}
+[0m16:09:35.549280 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '2c765528-07d4-4e28-890d-3a95858895ba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DC87A22580>]}
+[0m16:09:35.549980 [info ] [MainThread]: Registered adapter: bigquery=1.12.5
+[0m16:09:35.868313 [debug] [MainThread]: checksum: 6b6411fb925d7fe017d7428f9d9af996704b52c1bbfb75b401b39f0bcbc3f5dc, vars: {}, profile: , target: , version: 1.11.17
+[0m16:09:36.081191 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m16:09:36.081530 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m16:09:36.081775 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m16:09:36.120574 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '2c765528-07d4-4e28-890d-3a95858895ba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DC87EB9B50>]}
+[0m16:09:36.200655 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\manifest.json
+[0m16:09:36.203121 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\semantic_manifest.json
+[0m16:09:36.211669 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '2c765528-07d4-4e28-890d-3a95858895ba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DC87CAB7A0>]}
+[0m16:09:36.212207 [info ] [MainThread]: Found 2 models, 3 data tests, 1 source, 564 macros
+[0m16:09:36.212671 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '2c765528-07d4-4e28-890d-3a95858895ba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DC8803A430>]}
+[0m16:09:36.214154 [info ] [MainThread]: 
+[0m16:09:36.214505 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m16:09:36.214826 [info ] [MainThread]: 
+[0m16:09:36.215333 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m16:09:36.219235 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_curso-gcp-bigquery-518100'
+[0m16:09:36.219785 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:09:38.022248 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_curso-gcp-bigquery-518100_lab10_analytics'
+[0m16:09:38.022656 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:09:39.146513 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '2c765528-07d4-4e28-890d-3a95858895ba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DC83B25A50>]}
+[0m16:09:39.147038 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m16:09:39.150573 [debug] [Thread-1 (]: Began running node model.dbt_project_profile.stg_raw_orders
+[0m16:09:39.151012 [info ] [Thread-1 (]: 1 of 2 START sql view model lab10_analytics.stg_raw_orders ..................... [RUN]
+[0m16:09:39.151508 [debug] [Thread-1 (]: Acquiring new bigquery connection 'model.dbt_project_profile.stg_raw_orders'
+[0m16:09:39.151761 [debug] [Thread-1 (]: Began compiling node model.dbt_project_profile.stg_raw_orders
+[0m16:09:39.157804 [debug] [Thread-1 (]: Writing injected SQL for node "model.dbt_project_profile.stg_raw_orders"
+[0m16:09:39.159124 [debug] [Thread-1 (]: Began executing node model.dbt_project_profile.stg_raw_orders
+[0m16:09:39.187834 [debug] [Thread-1 (]: Writing runtime sql for node "model.dbt_project_profile.stg_raw_orders"
+[0m16:09:39.188871 [debug] [Thread-1 (]: On model.dbt_project_profile.stg_raw_orders: /* {"app": "dbt", "dbt_version": "1.11.17", "profile_name": "dbt_project_profile", "target_name": "dev", "node_id": "model.dbt_project_profile.stg_raw_orders"} */
+
+
+  create or replace view `curso-gcp-bigquery-518100`.`lab10_analytics`.`stg_raw_orders`
+  OPTIONS()
+  as WITH source AS (
+  SELECT * FROM `curso-gcp-bigquery-518100`.`lab10_raw`.`raw_orders`
+)
+
+SELECT
+  order_id,
+  customer_id,
+  -- dbt se encarga de convertir la fecha en cadena de texto a un formato tipo DATE real
+  PARSE_DATE('%Y-%m-%d', order_date) AS order_date,
+  amount,
+  COALESCE(status, 'unknown') AS status
+FROM source;
+
+
+[0m16:09:39.189435 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m16:09:40.079053 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=curso-gcp-bigquery-518100&j=bq:US:8806655a-64b6-4966-8963-2ad264a48d95&page=queryresults
+[0m16:09:40.832429 [debug] [Thread-1 (]: SQL status: OK in 0.753 seconds
+[0m16:09:40.894786 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2c765528-07d4-4e28-890d-3a95858895ba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DC87F33650>]}
+[0m16:09:40.895331 [info ] [Thread-1 (]: 1 of 2 OK created sql view model lab10_analytics.stg_raw_orders ................ [[32mCREATE VIEW (0 processed)[0m in 1.74s]
+[0m16:09:40.896053 [debug] [Thread-1 (]: Finished running node model.dbt_project_profile.stg_raw_orders
+[0m16:09:40.896641 [debug] [Thread-2 (]: Began running node model.dbt_project_profile.fct_orders_summary
+[0m16:09:40.896998 [info ] [Thread-2 (]: 2 of 2 START sql table model lab10_analytics.fct_orders_summary ................ [RUN]
+[0m16:09:40.897534 [debug] [Thread-2 (]: Acquiring new bigquery connection 'model.dbt_project_profile.fct_orders_summary'
+[0m16:09:40.897897 [debug] [Thread-2 (]: Began compiling node model.dbt_project_profile.fct_orders_summary
+[0m16:09:40.899681 [debug] [Thread-2 (]: Writing injected SQL for node "model.dbt_project_profile.fct_orders_summary"
+[0m16:09:40.900665 [debug] [Thread-2 (]: Began executing node model.dbt_project_profile.fct_orders_summary
+[0m16:09:40.925260 [debug] [Thread-2 (]: Writing runtime sql for node "model.dbt_project_profile.fct_orders_summary"
+[0m16:09:40.926496 [debug] [Thread-2 (]: On model.dbt_project_profile.fct_orders_summary: /* {"app": "dbt", "dbt_version": "1.11.17", "profile_name": "dbt_project_profile", "target_name": "dev", "node_id": "model.dbt_project_profile.fct_orders_summary"} */
+
+  
+    
+
+    create or replace table `curso-gcp-bigquery-518100`.`lab10_analytics`.`fct_orders_summary`
+      
+    
+    
+
+    
+    OPTIONS()
+    as (
+      WITH staging AS (
+  SELECT * FROM `curso-gcp-bigquery-518100`.`lab10_analytics`.`stg_raw_orders`
+)
+
+SELECT
+  customer_id,
+  COUNT(order_id) AS total_orders,
+  SUM(CASE WHEN status = 'completed' THEN amount ELSE 0 END) AS total_revenue,
+  SUM(CASE WHEN status = 'returned' THEN amount ELSE 0 END) AS total_returned_amount
+FROM staging
+GROUP BY customer_id
+    );
+  
+[0m16:09:40.926882 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m16:09:42.013436 [debug] [Thread-2 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=curso-gcp-bigquery-518100&j=bq:US:a130f528-dd99-4256-8649-18a36631989a&page=queryresults
+[0m16:09:43.423200 [debug] [Thread-2 (]: SQL status: OK in 1.409 seconds
+[0m16:09:43.816363 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2c765528-07d4-4e28-890d-3a95858895ba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DC88053EE0>]}
+[0m16:09:43.816868 [info ] [Thread-2 (]: 2 of 2 OK created sql table model lab10_analytics.fct_orders_summary ........... [[32mCREATE TABLE (3.0 rows, 195.0 Bytes processed)[0m in 2.92s]
+[0m16:09:43.817405 [debug] [Thread-2 (]: Finished running node model.dbt_project_profile.fct_orders_summary
+[0m16:09:43.818556 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m16:09:43.819124 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m16:09:43.819335 [debug] [MainThread]: Connection 'list_curso-gcp-bigquery-518100' was properly closed.
+[0m16:09:43.819519 [debug] [MainThread]: Connection 'list_curso-gcp-bigquery-518100_lab10_analytics' was properly closed.
+[0m16:09:43.819679 [debug] [MainThread]: Connection 'model.dbt_project_profile.stg_raw_orders' was properly closed.
+[0m16:09:43.819827 [debug] [MainThread]: Connection 'model.dbt_project_profile.fct_orders_summary' was properly closed.
+[0m16:09:43.820000 [info ] [MainThread]: 
+[0m16:09:43.820232 [info ] [MainThread]: Finished running 1 table model, 1 view model in 0 hours 0 minutes and 7.60 seconds (7.60s).
+[0m16:09:43.820744 [debug] [MainThread]: Command end result
+[0m16:09:43.843770 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\manifest.json
+[0m16:09:43.846784 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\semantic_manifest.json
+[0m16:09:43.852531 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\run_results.json
+[0m16:09:43.852825 [info ] [MainThread]: 
+[0m16:09:43.853261 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m16:09:43.853529 [info ] [MainThread]: 
+[0m16:09:43.853777 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=2
+[0m16:09:43.854499 [debug] [MainThread]: Command `dbt run` succeeded at 16:09:43.854417 after 9.28 seconds
+[0m16:09:43.854747 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DC89761E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DC87E1DFD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DCFB9779D0>]}
+[0m16:09:43.854988 [debug] [MainThread]: Flushing usage events
+[0m16:09:44.982705 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:09:50.995371 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A50F881550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A50D3C42D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A511C2F9D0>]}
+
+
+============================== 16:09:51.000146 | b1921af1-81ee-498b-a2b2-6b8bdd4094b9 ==============================
+[0m16:09:51.000146 [info ] [MainThread]: Running with dbt=1.11.17
+[0m16:09:51.001304 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Luciano Pulido\\Programacion\\Data Engineering\\curso-gcp-bigquery\\lab10-dbt-transformation\\dbt_project', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt test', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Luciano Pulido\\Programacion\\Data Engineering\\curso-gcp-bigquery\\lab10-dbt-transformation\\dbt_project\\logs'}
+[0m16:09:52.209418 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'b1921af1-81ee-498b-a2b2-6b8bdd4094b9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A515E4DF30>]}
+[0m16:09:52.263913 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'b1921af1-81ee-498b-a2b2-6b8bdd4094b9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A515D7E580>]}
+[0m16:09:52.264697 [info ] [MainThread]: Registered adapter: bigquery=1.12.5
+[0m16:09:52.625981 [debug] [MainThread]: checksum: 6b6411fb925d7fe017d7428f9d9af996704b52c1bbfb75b401b39f0bcbc3f5dc, vars: {}, profile: , target: , version: 1.11.17
+[0m16:09:52.841258 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m16:09:52.841610 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m16:09:52.841813 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m16:09:52.878135 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'b1921af1-81ee-498b-a2b2-6b8bdd4094b9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A516219B50>]}
+[0m16:09:52.960641 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\manifest.json
+[0m16:09:52.962797 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\semantic_manifest.json
+[0m16:09:52.979372 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'b1921af1-81ee-498b-a2b2-6b8bdd4094b9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A516009F40>]}
+[0m16:09:52.979849 [info ] [MainThread]: Found 2 models, 3 data tests, 1 source, 564 macros
+[0m16:09:52.980825 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b1921af1-81ee-498b-a2b2-6b8bdd4094b9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A5163E25F0>]}
+[0m16:09:52.982487 [info ] [MainThread]: 
+[0m16:09:52.983066 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m16:09:52.983481 [info ] [MainThread]: 
+[0m16:09:52.984047 [debug] [MainThread]: Acquiring new bigquery connection 'master'
+[0m16:09:52.987472 [debug] [ThreadPool]: Acquiring new bigquery connection 'list_curso-gcp-bigquery-518100_lab10_analytics'
+[0m16:09:52.987998 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:09:54.918423 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b1921af1-81ee-498b-a2b2-6b8bdd4094b9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A511FC5A50>]}
+[0m16:09:54.919418 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m16:09:54.927877 [debug] [Thread-3 (]: Began running node test.dbt_project_profile.unique_stg_raw_orders_order_id.d964d5e84a
+[0m16:09:54.928825 [debug] [Thread-1 (]: Began running node test.dbt_project_profile.assert_spent_non_negative
+[0m16:09:54.929956 [debug] [Thread-2 (]: Began running node test.dbt_project_profile.not_null_stg_raw_orders_order_id.c1e990a4a8
+[0m16:09:54.931105 [info ] [Thread-3 (]: 3 of 3 START test unique_stg_raw_orders_order_id ............................... [RUN]
+[0m16:09:54.935617 [debug] [Thread-3 (]: Acquiring new bigquery connection 'test.dbt_project_profile.unique_stg_raw_orders_order_id.d964d5e84a'
+[0m16:09:54.932477 [info ] [Thread-1 (]: 1 of 3 START test assert_spent_non_negative .................................... [RUN]
+[0m16:09:54.938510 [debug] [Thread-1 (]: Acquiring new bigquery connection 'test.dbt_project_profile.assert_spent_non_negative'
+[0m16:09:54.937056 [debug] [Thread-3 (]: Began compiling node test.dbt_project_profile.unique_stg_raw_orders_order_id.d964d5e84a
+[0m16:09:54.933959 [info ] [Thread-2 (]: 2 of 3 START test not_null_stg_raw_orders_order_id ............................. [RUN]
+[0m16:09:54.939361 [debug] [Thread-1 (]: Began compiling node test.dbt_project_profile.assert_spent_non_negative
+[0m16:09:54.974824 [debug] [Thread-2 (]: Acquiring new bigquery connection 'test.dbt_project_profile.not_null_stg_raw_orders_order_id.c1e990a4a8'
+[0m16:09:55.003983 [debug] [Thread-3 (]: Writing injected SQL for node "test.dbt_project_profile.unique_stg_raw_orders_order_id.d964d5e84a"
+[0m16:09:55.009249 [debug] [Thread-1 (]: Writing injected SQL for node "test.dbt_project_profile.assert_spent_non_negative"
+[0m16:09:55.010041 [debug] [Thread-2 (]: Began compiling node test.dbt_project_profile.not_null_stg_raw_orders_order_id.c1e990a4a8
+[0m16:09:55.039674 [debug] [Thread-2 (]: Writing injected SQL for node "test.dbt_project_profile.not_null_stg_raw_orders_order_id.c1e990a4a8"
+[0m16:09:55.043037 [debug] [Thread-3 (]: Began executing node test.dbt_project_profile.unique_stg_raw_orders_order_id.d964d5e84a
+[0m16:09:55.080894 [debug] [Thread-2 (]: Began executing node test.dbt_project_profile.not_null_stg_raw_orders_order_id.c1e990a4a8
+[0m16:09:55.095081 [debug] [Thread-2 (]: Writing runtime sql for node "test.dbt_project_profile.not_null_stg_raw_orders_order_id.c1e990a4a8"
+[0m16:09:55.090847 [debug] [Thread-3 (]: Writing runtime sql for node "test.dbt_project_profile.unique_stg_raw_orders_order_id.d964d5e84a"
+[0m16:09:55.096606 [debug] [Thread-1 (]: Began executing node test.dbt_project_profile.assert_spent_non_negative
+[0m16:09:55.101028 [debug] [Thread-1 (]: Writing runtime sql for node "test.dbt_project_profile.assert_spent_non_negative"
+[0m16:09:55.104092 [debug] [Thread-2 (]: On test.dbt_project_profile.not_null_stg_raw_orders_order_id.c1e990a4a8: /* {"app": "dbt", "dbt_version": "1.11.17", "profile_name": "dbt_project_profile", "target_name": "dev", "node_id": "test.dbt_project_profile.not_null_stg_raw_orders_order_id.c1e990a4a8"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from `curso-gcp-bigquery-518100`.`lab10_analytics`.`stg_raw_orders`
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m16:09:55.106973 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m16:09:55.106061 [debug] [Thread-1 (]: On test.dbt_project_profile.assert_spent_non_negative: /* {"app": "dbt", "dbt_version": "1.11.17", "profile_name": "dbt_project_profile", "target_name": "dev", "node_id": "test.dbt_project_profile.assert_spent_non_negative"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- Test personalizado de dbt: Comprobar que ninguna orden completada tenga un importe negativo
+-- Cualquier fila devuelta por esta consulta se interpretará como un fallo en la integridad
+
+SELECT
+  order_id,
+  amount
+FROM `curso-gcp-bigquery-518100`.`lab10_analytics`.`stg_raw_orders`
+WHERE status = 'completed' AND amount < 0
+  
+  
+      
+    ) dbt_internal_test
+[0m16:09:55.105177 [debug] [Thread-3 (]: On test.dbt_project_profile.unique_stg_raw_orders_order_id.d964d5e84a: /* {"app": "dbt", "dbt_version": "1.11.17", "profile_name": "dbt_project_profile", "target_name": "dev", "node_id": "test.dbt_project_profile.unique_stg_raw_orders_order_id.d964d5e84a"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with dbt_test__target as (
+
+  select order_id as unique_field
+  from `curso-gcp-bigquery-518100`.`lab10_analytics`.`stg_raw_orders`
+  where order_id is not null
+
+)
+
+select
+    unique_field,
+    count(*) as n_records
+
+from dbt_test__target
+group by unique_field
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m16:09:55.110177 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m16:09:55.109110 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m16:09:55.903940 [debug] [Thread-2 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=curso-gcp-bigquery-518100&j=bq:US:9fed8db3-d904-49a5-ab1c-b170e36812fa&page=queryresults
+[0m16:09:56.003887 [debug] [Thread-3 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=curso-gcp-bigquery-518100&j=bq:US:3dca23ee-3655-4435-9499-b0520947a465&page=queryresults
+[0m16:09:56.026273 [debug] [Thread-1 (]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=curso-gcp-bigquery-518100&j=bq:US:80688b82-a5ad-44e3-9848-9a028319127f&page=queryresults
+[0m16:09:56.262576 [debug] [Thread-2 (]: SQL status: OK in 0.358 seconds
+[0m16:09:56.373373 [debug] [Thread-1 (]: SQL status: OK in 0.346 seconds
+[0m16:09:56.374909 [debug] [Thread-3 (]: SQL status: OK in 0.370 seconds
+[0m16:09:57.131083 [info ] [Thread-1 (]: 1 of 3 PASS assert_spent_non_negative .......................................... [[32mPASS[0m in 2.19s]
+[0m16:09:57.132471 [debug] [Thread-1 (]: Finished running node test.dbt_project_profile.assert_spent_non_negative
+[0m16:09:57.142529 [info ] [Thread-2 (]: 2 of 3 PASS not_null_stg_raw_orders_order_id ................................... [[32mPASS[0m in 2.17s]
+[0m16:09:57.143958 [debug] [Thread-2 (]: Finished running node test.dbt_project_profile.not_null_stg_raw_orders_order_id.c1e990a4a8
+[0m16:09:57.200596 [info ] [Thread-3 (]: 3 of 3 PASS unique_stg_raw_orders_order_id ..................................... [[32mPASS[0m in 2.27s]
+[0m16:09:57.201832 [debug] [Thread-3 (]: Finished running node test.dbt_project_profile.unique_stg_raw_orders_order_id.d964d5e84a
+[0m16:09:57.204155 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m16:09:57.205181 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m16:09:57.205764 [debug] [MainThread]: Connection 'list_curso-gcp-bigquery-518100_lab10_analytics' was properly closed.
+[0m16:09:57.206443 [debug] [MainThread]: Connection 'test.dbt_project_profile.unique_stg_raw_orders_order_id.d964d5e84a' was properly closed.
+[0m16:09:57.207091 [debug] [MainThread]: Connection 'test.dbt_project_profile.assert_spent_non_negative' was properly closed.
+[0m16:09:57.207770 [debug] [MainThread]: Connection 'test.dbt_project_profile.not_null_stg_raw_orders_order_id.c1e990a4a8' was properly closed.
+[0m16:09:57.208534 [info ] [MainThread]: 
+[0m16:09:57.209411 [info ] [MainThread]: Finished running 3 data tests in 0 hours 0 minutes and 4.22 seconds (4.22s).
+[0m16:09:57.211671 [debug] [MainThread]: Command end result
+[0m16:09:57.262929 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\manifest.json
+[0m16:09:57.267386 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\semantic_manifest.json
+[0m16:09:57.282554 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Luciano Pulido\Programacion\Data Engineering\curso-gcp-bigquery\lab10-dbt-transformation\dbt_project\target\run_results.json
+[0m16:09:57.283375 [info ] [MainThread]: 
+[0m16:09:57.284634 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m16:09:57.285411 [info ] [MainThread]: 
+[0m16:09:57.286622 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=3
+[0m16:09:57.292112 [debug] [MainThread]: Command `dbt test` succeeded at 16:09:57.291559 after 6.45 seconds
+[0m16:09:57.293678 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A5163BBDD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A50FD0A150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A50FD08B50>]}
+[0m16:09:57.294613 [debug] [MainThread]: Flushing usage events
+[0m16:09:57.989998 [debug] [MainThread]: An error was encountered while trying to flush usage events
